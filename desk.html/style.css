@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #faf7f7;
+    color: #00ad45;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 4rem;
+    color: #ff001e;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #000000;
+}
+
+/* SECTIONS */
+.section {
+    padding: 100px 10%;
+}
+
+.topic {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 0.8s ease;
+}
+
+.topic.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.topic.reverse {
+    flex-direction: row-reverse;
+}
+
+.content h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.6rem;
+    color: #100cff;
+}
+
+.content h3 {
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.content p {
+    color: #004232;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #ee732c;
+    color: #011d41;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* IDEAS */
+.ideas {
+    margin-bottom: 20px;
+    color: #3adec2;
+}
+
+.hidden {
+    display: none;
+}
+
+/* IMAGES */
+.images {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.images img {
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(118, 107, 200, 0.982);
+}
+
+/* ABOUT */
+.about {
+    background: #d1d3d8;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.8rem;
+    color: #bf1d1d;
+}
+
+.about .name {
+    margin-top: 20px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.about a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: #f0e912;
+    color: #003cff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
